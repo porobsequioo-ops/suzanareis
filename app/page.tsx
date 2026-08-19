@@ -287,6 +287,48 @@ export default function Home() {
         </div>
       </section>
 
+      {/* MINHA CASA MINHA VIDA SECTION */}
+      <section className="py-20 bg-white border-t border-charcoal-100">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="grid lg:grid-cols-12 gap-12 items-center">
+            {/* Image Col */}
+            <div className="lg:col-span-5 flex justify-center">
+              <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-3xl overflow-hidden shadow-md border border-charcoal-100 bg-white">
+                <Image
+                  src="/minhacasaminhavida.jpeg"
+                  alt="Minha Casa Minha Vida"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+            </div>
+
+            {/* Text Col */}
+            <div className="lg:col-span-7">
+              <span className="text-gold font-bold text-sm tracking-widest uppercase">Programa Oficial</span>
+              <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mt-2 mb-6 text-charcoal-900">
+                Como funciona o Minha Casa Minha Vida?
+              </h2>
+              <p className="text-charcoal-800 text-base md:text-lg leading-relaxed mb-6">
+                O Minha Casa Minha Vida é o maior programa de habitação do país, facilitando a compra do primeiro imóvel para famílias com renda bruta de até R$ 8.000 por mês. O programa oferece excelentes subsídios (descontos) de acordo com a sua faixa de renda.
+              </p>
+              <p className="text-charcoal-800 text-base leading-relaxed mb-8">
+                Como especialista credenciada no programa Caixa, a Suzana Reis ajuda você a entender em qual faixa de renda você se enquadra (Faixa 1, 2 ou 3) e qual o valor máximo de subsídio que você pode receber para abater na entrada.
+              </p>
+
+              <a
+                href={getSuzanaWaLink("Olá Suzana, gostaria de falar com uma especialista sobre as regras e subsídios do Minha Casa Minha Vida.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold py-4 px-8 rounded-full shadow-md hover:shadow-lg transition-all duration-200"
+              >
+                Falar com Especialista MCMV
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FEATURED PROPERTIES / EMPREENDIMENTOS SECTION */}
       <section id="empreendimentos" className="py-20 md:py-28 bg-white">
         <div className="container mx-auto px-4 md:px-8">
@@ -304,11 +346,13 @@ export default function Home() {
             {/* Property 1 */}
             <div className="bg-charcoal-50 rounded-3xl overflow-hidden border border-charcoal-100 flex flex-col shadow-sm group hover:shadow-lg transition-all duration-300">
               <div className="relative h-64 md:h-80 w-full overflow-hidden">
-                <Image
-                  src="/apartment1.jpg"
-                  alt="Residencial Vista Verde Interior"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                <video
+                  src="/Clipcampogrande.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-4 left-4 bg-charcoal-950/90 text-gold text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">
                   Na Planta
@@ -326,9 +370,9 @@ export default function Home() {
                     </svg>
                     <span>Zona Oeste, Rio de Janeiro</span>
                   </div>
-                  <h3 className="text-2xl font-bold text-charcoal-900 mb-3">Residencial Vista Verde</h3>
+                  <h3 className="text-2xl font-bold text-charcoal-900 mb-3">Lançamento em Campo Grande</h3>
                   <p className="text-charcoal-700 text-sm leading-relaxed mb-6">
-                    Lindo lançamento de 2 quartos com varanda gourmet, vaga na garagem e área de lazer equipada (churrasqueira, salão de festas, playground). Condições facilitadas de entrada.
+                    Lindo lançamento em Campo Grande de 2 quartos com varanda gourmet, vaga na garagem e área de lazer equipada (churrasqueira, salão de festas, playground). Condições facilitadas de entrada.
                   </p>
                   
                   {/* Quick features */}
@@ -349,7 +393,7 @@ export default function Home() {
                 </div>
 
                 <a
-                  href={getSuzanaWaLink("Olá Suzana, gostaria de saber mais informações sobre o Residencial Vista Verde na Planta.")}
+                  href={getSuzanaWaLink("Olá Suzana, gostaria de saber mais informações sobre o Lançamento em Campo Grande na Planta.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full text-center bg-charcoal-900 hover:bg-gold hover:text-charcoal-950 text-white font-bold py-3.5 px-6 rounded-xl transition-all duration-300"
@@ -362,11 +406,13 @@ export default function Home() {
             {/* Property 2 */}
             <div className="bg-charcoal-50 rounded-3xl overflow-hidden border border-charcoal-100 flex flex-col shadow-sm group hover:shadow-lg transition-all duration-300">
               <div className="relative h-64 md:h-80 w-full overflow-hidden">
-                <Image
-                  src="/apartment2.jpg"
-                  alt="Condomínio com piscina"
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                <video
+                  src="/Clipparkshopping.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-4 left-4 bg-charcoal-950/90 text-gold text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">
                   Lançamento
@@ -384,9 +430,9 @@ export default function Home() {
                     </svg>
                     <span>Região Metropolitana, Rio de Janeiro</span>
                   </div>
-                  <h3 className="text-2xl font-bold text-charcoal-900 mb-3">Residencial Clube dos Lagos</h3>
+                  <h3 className="text-2xl font-bold text-charcoal-900 mb-3">Lançamento Próximo ao Park Shopping</h3>
                   <p className="text-charcoal-700 text-sm leading-relaxed mb-6">
-                    O condomínio clube perfeito para a sua família. Segurança 24 horas, piscina, quadra recreativa, churrasqueira, pet place e academia ao ar livre. Parcelas que cabem no seu orçamento.
+                    O condomínio clube perfeito para a sua família, próximo ao Park Shopping Campo Grande. Segurança 24 horas, piscina, quadra recreativa, churrasqueira, pet place e academia ao ar livre. Parcelas que cabem no seu orçamento.
                   </p>
                   
                   {/* Quick features */}
@@ -407,7 +453,7 @@ export default function Home() {
                 </div>
 
                 <a
-                  href={getSuzanaWaLink("Olá Suzana, gostaria de fazer uma simulação personalizada para o Residencial Clube dos Lagos.")}
+                  href={getSuzanaWaLink("Olá Suzana, gostaria de fazer uma simulação personalizada para o Lançamento Próximo ao Park Shopping.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full text-center bg-charcoal-900 hover:bg-gold hover:text-charcoal-950 text-white font-bold py-3.5 px-6 rounded-xl transition-all duration-300"
@@ -417,6 +463,23 @@ export default function Home() {
               </div>
             </div>
           </div>
+
+          {/* Marketplace Banner Link */}
+          <div className="mt-16 text-center">
+            <p className="text-charcoal-700 text-sm mb-4">Quer ver todas as nossas ofertas e lançamentos ativos?</p>
+            <a
+              href="https://www.facebook.com/marketplace/profile/100065473744811/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 border border-charcoal-200 hover:border-gold bg-charcoal-50 hover:bg-white text-charcoal-900 font-bold py-3.5 px-8 rounded-full shadow-sm hover:shadow-md transition-all duration-300"
+            >
+              <svg className="w-5 h-5 fill-current text-[#1877F2]" viewBox="0 0 24 24">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+              Ver Catálogo no Facebook Marketplace
+            </a>
+          </div>
+
         </div>
       </section>
 
@@ -441,7 +504,7 @@ export default function Home() {
                   <path d="M6.267 3.455a.75.75 0 00-.75-.75H3.5a.75.75 0 00-.75.75v2.017c0 .193.076.377.213.514l8.324 8.324a1.5 1.5 0 002.122 0l4.243-4.243a1.5 1.5 0 000-2.122L9.328 3.67a.75.75 0 00-.514-.213H6.267zM7.5 7a1.5 1.5 0 113 0 1.5 1.5 0 01-3 0z" />
                 </svg>
                 <div className="text-left">
-                  <p className="text-xs text-charcoal-700 font-bold uppercase tracking-wider">CRECI-RJ</p>
+                  <p className="text-xs text-charcoal-700 font-bold uppercase tracking-wider">CRECI-RJ 86182</p>
                   <p className="text-sm font-extrabold text-charcoal-900">Credenciada</p>
                 </div>
               </div>
@@ -620,9 +683,9 @@ export default function Home() {
                 <div className="space-y-6">
                   {/* Phone */}
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 rounded-lg bg-gold/10 text-gold flex items-center justify-center shrink-0">
-                      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    <div className="w-10 h-10 rounded-lg bg-[#25D366]/10 text-[#25D366] flex items-center justify-center shrink-0">
+                      <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.067 2.877 1.215 3.076.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.704 1.458h.006c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                       </svg>
                     </div>
                     <div>
@@ -650,16 +713,30 @@ export default function Home() {
 
                   {/* Instagram */}
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 rounded-lg bg-gold/10 text-gold flex items-center justify-center shrink-0">
-                      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01" />
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                    <div className="w-10 h-10 rounded-lg bg-[#E1306C]/10 text-[#E1306C] flex items-center justify-center shrink-0">
+                      <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
                       </svg>
                     </div>
                     <div>
                       <p className="text-xs text-charcoal-700 font-bold uppercase">Instagram</p>
                       <a href="https://instagram.com/suzanamaria.mnreis" target="_blank" rel="noopener noreferrer" className="text-charcoal-900 font-semibold hover:text-gold transition-colors">
                         @suzanamaria.mnreis
+                      </a>
+                    </div>
+                  </div>
+
+                  {/* Facebook Marketplace */}
+                  <div className="flex items-start gap-4">
+                    <div className="w-10 h-10 rounded-lg bg-[#1877F2]/10 text-[#1877F2] flex items-center justify-center shrink-0">
+                      <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-xs text-charcoal-700 font-bold uppercase">Marketplace</p>
+                      <a href="https://www.facebook.com/marketplace/profile/100065473744811/" target="_blank" rel="noopener noreferrer" className="text-charcoal-900 font-semibold hover:text-gold transition-colors">
+                        Perfil de Ofertas no Facebook
                       </a>
                     </div>
                   </div>
@@ -770,12 +847,50 @@ export default function Home() {
               </ul>
             </div>
 
-            {/* Col 4: Contact Info */}
             <div>
               <h4 className="text-sm font-bold uppercase tracking-wider text-gold mb-6">Contato Direto</h4>
-              <p className="text-sm text-charcoal-200 mb-2"><b>Fone/WhatsApp:</b><br />+55 (21) 96427-6970</p>
-              <p className="text-sm text-charcoal-200 mb-2"><b>E-mail:</b><br />contato.suzanamreis@gmail.com</p>
-              <p className="text-sm text-charcoal-200"><b>Insta:</b><br />@suzanamaria.mnreis</p>
+              <p className="text-sm text-charcoal-200 mb-2">
+                <b>Fone/WhatsApp:</b><br />
+                <a
+                  href={getSuzanaWaLink("Olá, eu vim do site e gostaria de agendar uma consulta")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-gold transition-colors"
+                >
+                  +55 (21) 96427-6970
+                </a>
+              </p>
+              <p className="text-sm text-charcoal-200 mb-2">
+                <b>E-mail:</b><br />
+                <a
+                  href="mailto:contato.suzanamreis@gmail.com"
+                  className="hover:text-gold transition-colors"
+                >
+                  contato.suzanamreis@gmail.com
+                </a>
+              </p>
+              <p className="text-sm text-charcoal-200 mb-2">
+                <b>Instagran:</b><br />
+                <a
+                  href="https://instagram.com/suzanamaria.mnreis"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-gold transition-colors"
+                >
+                  @suzanamaria.mnreis
+                </a>
+              </p>
+              <p className="text-sm text-charcoal-200">
+                <b>Marketplace:</b><br />
+                <a
+                  href="https://www.facebook.com/marketplace/profile/100065473744811/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-gold transition-colors"
+                >
+                  Ver Perfil Facebook
+                </a>
+              </p>
             </div>
 
           </div>
@@ -784,14 +899,14 @@ export default function Home() {
           <div className="border-t border-charcoal-800 pt-8 pb-4 flex flex-col md:flex-row items-center justify-between text-xs text-charcoal-200 text-center md:text-left gap-4">
             <div>
               <p>© 2026 Suzana Reis Imóveis. Todos os direitos reservados.</p>
-              <p className="mt-1 text-charcoal-700">CRECI-RJ sob registro ativo de corretagem imobiliária.</p>
+              <p className="mt-1 text-charcoal-700">CRECI-RJ 86182 sob registro ativo de corretagem imobiliária.</p>
             </div>
             
             {/* Developer Button - bottom line */}
             <div className="flex items-center gap-2">
               <span className="text-charcoal-700">Desenvolvido por</span>
               <a
-                href={getDevWaLink("Olá! Gostaria de saber mais sobre o orçamento para a criação de sites e sistemas web.")}
+                href="https://msodevsites.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-charcoal-900 border border-charcoal-800 rounded-full px-3 py-1.5 hover:border-gold hover:bg-black transition-all duration-200"
